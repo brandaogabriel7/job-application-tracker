@@ -11,3 +11,26 @@ generator client {
 datasource db {
   provider = "sqlite"
 }
+
+model Application {
+  id  Int @id @default(autoincrement())
+  company String
+  role String
+  url String?
+  status Status @default(SAVED)
+  salaryRange String?
+  notes String?
+  appliedAt DateTime?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+enum Status {
+  SAVED
+  APPLIED
+  SCREENING
+  INTERVIEWING
+  OFFER
+  REJECTED
+  WITHDRAWN
+}
