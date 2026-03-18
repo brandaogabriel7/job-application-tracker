@@ -26,9 +26,10 @@ Application { id, company, role, url?, status (SAVED|APPLIED|SCREENING|INTERVIEW
 7. **Authentication** — Auth.js, middleware, userId on Application
 
 ## Current Progress
-- **Phase 1: Scaffold & Data Model** — IN PROGRESS (started 2026-03-18)
+- **Phase 1: Scaffold & Data Model** — DONE (2026-03-18)
   - [x] create-next-app with TypeScript, Tailwind, App Router, React Compiler
   - [x] Initialize Prisma with SQLite
-  - [ ] Define Application schema
-  - [ ] Create seed script
-  - [ ] Run first migration
+  - [x] Define Application schema + first migration
+  - [x] Prisma client singleton (src/lib/db.ts)
+  - [x] Seed script (7 applications across all statuses)
+- **Phase 2: List & Detail Pages** — UP NEXT
